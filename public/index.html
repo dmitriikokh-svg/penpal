@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Penpal — a language partner who remembers you</title>
+  <meta name="description" content="Practise a language with a penpal who remembers everything you've told them and every mistake you've made. Runs on long-context models on Gonka inference.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <!-- first visit: who are you, who do you want to write to -->
+  <section class="setup" id="setup" hidden>
+    <h1>Penpal</h1>
+    <p class="tagline">A language partner who remembers everything you've told them, and every mistake you've made.</p>
+    <form id="setup-form">
+      <div class="row">
+        <label>Your name<input id="f-name" maxlength="40" autocomplete="given-name" placeholder="Alex"></label>
+        <label>You speak<select id="f-native"></select></label>
+      </div>
+      <fieldset class="levels">
+        <legend>Your level</legend>
+        <div id="f-levels"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Write to</legend>
+        <div class="pals" id="f-pals"></div>
+      </fieldset>
+      <button type="submit" class="primary">Start writing</button>
+    </form>
+  </section>
+
+  <!-- the correspondence -->
+  <main class="desk" id="desk" hidden>
+    <header class="pal-head">
+      <div class="stamp" id="stamp"></div>
+      <div>
+        <h2 id="pal-name"></h2>
+        <p id="pal-meta"></p>
+      </div>
+      <button type="button" class="ghost" id="switch">Change</button>
+    </header>
+
+    <div class="letters" id="letters" aria-live="polite"></div>
+
+    <form class="compose" id="compose">
+      <textarea id="msg" rows="2" maxlength="1000" placeholder="Write back…"></textarea>
+      <button type="submit" id="send" class="primary">Send</button>
+    </form>
+    <p class="usage" id="usage"></p>
+
+    <aside class="notebook">
+      <div class="memory">
+        <h3>Memory</h3>
+        <div class="bar"><i id="mem-bar"></i></div>
+        <p id="mem-text"></p>
+      </div>
+      <nav class="tabs" id="tabs">
+        <button type="button" data-tab="mistakes" class="on">Mistakes</button>
+        <button type="button" data-tab="words">Words</button>
+        <button type="button" data-tab="facts">About you</button>
+      </nav>
+      <ul class="pane" id="pane"></ul>
+      <div class="stats" id="stats"></div>
+      <div class="tools">
+        <button type="button" class="link" id="export">Export</button>
+        <label class="link">Import<input type="file" id="import" accept="application/json" hidden></label>
+        <button type="button" class="link danger" id="forget">Forget everything</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="foot">
+    A community project on <a href="https://gonka.ai" target="_blank" rel="noopener">Gonka</a> inference. Your letters stay in this browser and are sent to an open model only to write the reply.
+  </footer>
+</body>
+</html>
