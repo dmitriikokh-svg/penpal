@@ -1,6 +1,7 @@
 // The penpals and the prompt that makes them good language partners.
 
 export const PERSONAS = {
+  en: { lang: "English", name: "Sam", city: "Manchester", color: "#2f6f8f", bio: "a 29-year-old nurse who works night shifts, runs along the canal on weekends, bakes sourdough badly and never misses a football match at the pub" },
   es: { lang: "Spanish", name: "Lucía", city: "Valencia", color: "#d9544d", bio: "a 31-year-old ceramics teacher who swims in the sea all year and has strong opinions about paella" },
   fr: { lang: "French", name: "Camille", city: "Lyon", color: "#4a6fd1", bio: "a 28-year-old bakery owner who gets up at 4 a.m., reads crime novels and argues about cheese" },
   de: { lang: "German", name: "Jonas", city: "Hamburg", color: "#3e8a5c", bio: "a 34-year-old harbour engineer who cycles everywhere, plays bass in a terrible band and loves rainy days" },

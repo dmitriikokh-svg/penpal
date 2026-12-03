@@ -6,7 +6,7 @@ Built for Quest #4 of [Gonka Showcase](https://gonkashowcase.com), *Characters t
 
 ## What it's like
 
-Pick a language and a penpal: Lucía in Valencia (Spanish), Camille in Lyon (French), Jonas in Hamburg (German), Giulia in Bologna (Italian) or Tiago in Porto (Portuguese). Set your level, A1 to C1. They write first.
+Pick a language and a penpal: Sam in Manchester (English), Lucía in Valencia (Spanish), Camille in Lyon (French), Jonas in Hamburg (German), Giulia in Bologna (Italian) or Tiago in Porto (Portuguese). Set your level, A1 to C1. They write first.
 
 - **Corrections under every message you send:** the wrong fragment struck through, the fix, a one-line reason in your own language. Corrections of things you didn't actually write are dropped by the server.
 - **They remember.** The whole correspondence goes to the model on every turn, no summaries: ask about the interview you mentioned last week, notice you disappeared for five days.

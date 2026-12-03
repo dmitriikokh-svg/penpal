@@ -61,7 +61,7 @@ legend { font-size: 13px; color: var(--ink-2); margin-bottom: 8px; padding: 0; }
 }
 .chip-radio input:checked + span { background: var(--ink); color: var(--sheet); border-color: var(--ink); }
 .chip-radio input:focus-visible + span { outline: 2px solid var(--accent); }
-.pals { display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: 10px; }
+.pals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .pal-card {
   position: relative;
   background: var(--sheet);
@@ -195,4 +195,5 @@ legend { font-size: 13px; color: var(--ink-2); margin-bottom: 8px; padding: 0; }
   .letter { max-width: 94%; }
   .setup h1 { font-size: 48px; }
   .setup .row { grid-template-columns: 1fr; }
+  .pals { grid-template-columns: repeat(2, 1fr); }
 }

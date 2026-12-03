@@ -67,7 +67,7 @@ function openSetup() {
     lab.querySelector("b").textContent = x.name;
     lab.querySelector("small").textContent = x.city;
     lab.querySelector(".lang").textContent = x.lang + (known ? ` · ${known} letters` : "");
-    lab.querySelector("input").checked = id === (store.current ?? "es");
+    lab.querySelector("input").checked = id === (store.current ?? Object.keys(config.personas)[0]);
     $("f-pals").append(lab);
   }
 }
@@ -76,7 +76,7 @@ $("setup-form").addEventListener("submit", (e) => {
   e.preventDefault();
   const f = new FormData(e.target);
   store.profile = { learner: $("f-name").value.trim(), native: $("f-native").value, level: f.get("level") || "A2" };
-  store.current = f.get("pal") || "es";
+  store.current = f.get("pal") || Object.keys(config.personas)[0];
   save();
   openDesk();
 });
